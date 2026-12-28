@@ -296,5 +296,77 @@
         "title": "نظام المالية العائلية"
       }
     ]
+  },
+  "english": {
+    "start_date": "2026-12-29",
+    "streak_target": 90,
+    "level": "A2+ / B1 فالهضرة",
+    "status_now": "كتفهم نص فيديو بلا ترجمة، عندك الوقت مفتوح، وهضرت 37 ثانية بالإنجليزية بطلاقة نسبياً. المشكل الوحيد: ما عندكش مع شكون تهضر.",
+    "phases": [
+      {
+        "name": "الشهر 1-2 — هضرة يومية",
+        "from_day": 1,
+        "to_day": 60,
+        "what": "voice note 15 دقيقة كل نهار + تصحيح مؤجل"
+      },
+      {
+        "name": "الشهر 3-4 — سمع وتقليد",
+        "from_day": 61,
+        "to_day": 120,
+        "what": "نفس المقطع 3 مرات، ومن بعد عاودو بلسانك"
+      },
+      {
+        "name": "الشهر 5-6 — مواقف حقيقية",
+        "from_day": 121,
+        "to_day": 180,
+        "what": "مقابلة، مكالمة، سفر — بالإنجليزية الحقيقية"
+      }
+    ],
+    "questions": [
+      "What did you do today?",
+      "Describe your morning in three sentences.",
+      "What is one thing you want to change this month?",
+      "Tell me about a video you watched this week.",
+      "What would you do with one extra hour every day?",
+      "Describe your city to someone who has never been there.",
+      "What was the last thing that made you laugh?",
+      "Explain your work to a ten-year-old.",
+      "What are you good at, and how did you get good at it?",
+      "Tell me about a mistake that taught you something.",
+      "What did you eat today, and how did you make it?",
+      "If you could call anyone right now, who would it be and why?",
+      "What is the hardest part of your day?",
+      "Describe a person you respect.",
+      "What did you plan for tomorrow?",
+      "Tell me about a place you want to visit.",
+      "What is one skill you are learning right now?",
+      "Describe the last photo you took.",
+      "What would you tell yourself one year ago?",
+      "Tell me about a good film you saw.",
+      "What do you do when you feel tired?",
+      "Why did you start your channel?",
+      "What is a small win from this week?",
+      "Describe your ideal Saturday.",
+      "What question do you wish people asked you?"
+    ],
+    "mistakes": [
+      {
+        "wrong": "in the last year",
+        "right": "in my final year",
+        "why": "«last year» هي العام اللي فات. بغيتي تقول السنة الأخيرة فالدراسة = «final year»."
+      },
+      {
+        "wrong": "I'm I'm …",
+        "right": "وقّف ثانية، ومن بعد كمّل",
+        "why": "التكرار كيوقع ملي كتفكر. سكوت ثانية وحدة أرحم من «I'm I'm»."
+      }
+    ],
+    "log": [
+      {
+        "date": "28/12",
+        "note": "37 ثانية بلا توقف — الطلاقة مزيانة، التصحيح مؤجل."
+      }
+    ],
+    "done_days": []
   }
 }

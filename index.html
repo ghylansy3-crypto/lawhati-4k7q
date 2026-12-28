@@ -46,16 +46,17 @@ header .grow{flex:1;min-width:0}
 main{padding:14px 14px 8px;max-width:640px;margin:0 auto}
 nav.tabs{
   position:fixed;inset-inline:0;bottom:0;z-index:30;
-  display:grid;grid-template-columns:repeat(4,1fr);
+  display:grid;grid-template-columns:repeat(5,1fr);
   background:rgba(13,18,25,.97);backdrop-filter:blur(10px);
   border-top:1px solid var(--line);
   padding-bottom:env(safe-area-inset-bottom);
 }
 nav.tabs button{
-  background:none;border:0;color:var(--mut);font:inherit;font-size:11.5px;
-  padding:9px 0 10px;display:flex;flex-direction:column;align-items:center;gap:3px;
+  background:none;border:0;color:var(--mut);font:inherit;font-size:10.5px;
+  padding:8px 0 9px;display:flex;flex-direction:column;align-items:center;gap:3px;white-space:nowrap;
 }
 nav.tabs button .ico{font-size:18px;line-height:1}
+nav.tabs button .ico.txt{font-size:13.5px;font-weight:800;letter-spacing:.5px}
 nav.tabs button.on{color:var(--accent)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;margin-bottom:12px}
 .card h2{font-size:14px;margin:0 0 10px;font-weight:700;color:var(--fg)}
@@ -114,6 +115,15 @@ ul.list li .t{color:var(--mut);font-variant-numeric:tabular-nums;font-size:12px;
   background:#241c08;border:1px solid #4a3a12;color:var(--warn);
   font-size:12px;padding:9px 12px;border-radius:12px;margin-bottom:12px;
 }
+.q-en{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:13px 14px;
+  font-size:19px;line-height:1.45;font-weight:600;letter-spacing:.1px}
+a.go.wide{display:block;text-align:center;margin-top:11px;padding:10px;font-size:13.5px;border-radius:12px;
+  color:#0b0f14;background:var(--accent);border:1px solid #2bb98d;text-decoration:none;font-weight:700}
+.mis{padding:9px 0;border-bottom:1px solid #172029}
+.mis:last-child{border-bottom:0}
+.mis .w{color:#ef9b9b;font-size:13.5px;direction:ltr;text-align:right}
+.mis .r{color:var(--accent);font-size:13.5px;margin-top:2px}
+.mis .y{color:var(--mut);font-size:11.5px;margin-top:3px}
 .foot{text-align:center;color:#5c6878;font-size:10.5px;padding:18px 0 6px}
 </style>
 </head>
@@ -130,6 +140,7 @@ ul.list li .t{color:var(--mut);font-variant-numeric:tabular-nums;font-size:12px;
   <button data-tab="today" class="on"><span class="ico">◉</span>اليوم</button>
   <button data-tab="projects"><span class="ico">▦</span>المشاريع</button>
   <button data-tab="challenge"><span class="ico">◆</span>التحدي</button>
+  <button data-tab="english"><span class="ico txt">Aa</span>الإنجليزية</button>
   <button data-tab="updates"><span class="ico">✳</span>التحديثات</button>
 </nav>
 <script>
@@ -288,6 +299,25 @@ function viewProjects(){
   return h;
 }
 
+function enDay(){
+  var e = S && S.english; if(!e || !e.start_date) return null;
+  var st = new Date(e.start_date+"T00:00:00+01:00");
+  var now = new Date(dayKey(new Date())+"T00:00:00+01:00");
+  return Math.floor((now-st)/86400000) + 1;
+}
+function enDoneSet(){
+  var set = {};
+  try { JSON.parse(store("en:done")||"[]").forEach(function(d){ set[d]=1; }); } catch(e){}
+  var e = S && S.english;
+  ((e && e.done_days) || []).forEach(function(d){ set[d]=1; });
+  return set;
+}
+function enStreak(){
+  var set = enDoneSet(), n = 0, d = new Date();
+  if(!set[dayKey(d)]) d.setDate(d.getDate()-1);
+  while(set[dayKey(d)]){ n++; d.setDate(d.getDate()-1); }
+  return n;
+}
 function challengeDay(){
   var c = S && S.challenge; if(!c) return null;
   var start = new Date(c.start_date+"T00:00:00+01:00");
@@ -359,6 +389,55 @@ function viewChallenge(){
   return h;
 }
 
+function viewEnglish(){
+  var e = (S && S.english) || null;
+  if(!e) return '<div class="empty">قسم الإنجليزية ما مسجلش.</div>';
+  var day = enDay() || 1;
+  var target = e.streak_target || 90;
+  var streak = enStreak();
+  var today = todayKey();
+  var doneToday = !!enDoneSet()[today];
+  var phase = (e.phases||[]).filter(function(p){ return day >= p.from_day && day <= p.to_day; })[0] || (e.phases||[])[0] || {};
+  var month = Math.max(1, Math.ceil(day/30));
+  var h = "";
+
+  h += '<div class="card"><div class="row between">'+
+    '<div><div class="big">الشهر '+arNum(month)+' · النهار '+arNum(Math.max(day,0))+'</div>'+
+    '<div class="mut small">'+esc(phase.name||"")+'</div></div>'+
+    '<div style="text-align:left"><div class="small mut">الستريك</div>'+
+    '<div style="font-size:21px;font-weight:800">'+arNum(streak)+'<span class="mut" style="font-size:12px"> / '+arNum(target)+'</span></div></div></div>'+
+    '<div class="bar"><i style="width:'+Math.min(100, Math.round(streak/target*100))+'%"></i></div>'+
+    '<div class="tiny mut">'+esc(phase.what||"")+'</div></div>';
+
+  var qs = e.questions || [];
+  var q = qs.length ? qs[(Math.max(day,1)-1) % qs.length] : "";
+  h += '<div class="card"><h2>مهمة اليوم</h2>'+
+    '<div class="q-en" dir="ltr">'+esc(q)+'</div>'+
+    '<a class="go wide" href="https://t.me/Maawan_bot" target="_blank" rel="noopener">صيفط voice note فالتليغرام</a>'+
+    '<label class="ask" style="border:0;padding-bottom:0"><input type="checkbox" data-en="'+esc(today)+'" '+(doneToday?"checked":"")+'>'+
+    '<span class="tx'+(doneToday?" done":"")+'">درت الvoice note اليوم (15 دقيقة)</span></label></div>';
+
+  h += '<div class="card"><h2>فين نتا <span class="sub">'+esc(e.level||"")+'</span></h2><div class="tx small" style="color:#c8d3e0">'+esc(e.status_now||"")+'</div></div>';
+
+  var ms = e.mistakes || [];
+  h += '<div class="card"><h2>ليستة الغلطات <span class="sub">'+arNum(ms.length)+'</span></h2>';
+  if(!ms.length) h += '<div class="empty">ما كاينينش.</div>';
+  ms.forEach(function(m){
+    h += '<div class="mis"><div class="w">'+esc(m.wrong)+'</div><div class="r">'+esc(m.right)+'</div>'+
+      (m.why ? '<div class="y">'+esc(m.why)+'</div>' : '')+'</div>';
+  });
+  h += '</div>';
+
+  var lg = e.log || [];
+  h += '<div class="card"><h2>السجل</h2>';
+  if(!lg.length) h += '<div class="empty">ما كاينش.</div>';
+  lg.forEach(function(l){
+    h += '<div class="upd"><div class="h"><span class="tm">'+esc(l.date||"")+'</span></div><div class="tx">'+esc(l.note||"")+'</div></div>';
+  });
+  h += '</div>';
+  return h;
+}
+
 function viewUpdates(){
   var ups = (S&&S.updates)||[];
   var h = '<div class="card"><h2>التحديثات</h2>';
@@ -387,6 +466,7 @@ function render(){
   } else if(TAB==="today") h = viewToday();
   else if(TAB==="projects") h = viewProjects();
   else if(TAB==="challenge") h = viewChallenge();
+  else if(TAB==="english") h = viewEnglish();
   else h = viewUpdates();
   $("#app").innerHTML = h;
   var when = (L && L.generated_at) || (S && S.updated_at);
@@ -399,6 +479,16 @@ function bind(){
     el.addEventListener("change", function(){
       store("ask:"+el.getAttribute("data-ask"), el.checked?"1":"");
       if(!el.checked) localStorage.removeItem("ask:"+el.getAttribute("data-ask"));
+      render();
+    });
+  });
+  document.querySelectorAll("[data-en]").forEach(function(el){
+    el.addEventListener("change", function(){
+      var k = el.getAttribute("data-en");
+      var arr = [];
+      try { arr = JSON.parse(store("en:done")||"[]"); } catch(e){ arr = []; }
+      if(el.checked){ if(arr.indexOf(k)<0) arr.push(k); } else { arr = arr.filter(function(x){ return x!==k; }); }
+      store("en:done", JSON.stringify(arr));
       render();
     });
   });
@@ -425,7 +515,7 @@ document.querySelectorAll("nav.tabs button").forEach(function(b){
 });
 $("#refresh").addEventListener("click", function(){ $("#meta").textContent = "كيتحدّث…"; load(); });
 
-if(["today","projects","challenge","updates"].indexOf(location.hash.slice(1)) >= 0){
+if(["today","projects","challenge","english","updates"].indexOf(location.hash.slice(1)) >= 0){
   TAB = location.hash.slice(1);
   document.querySelectorAll("nav.tabs button").forEach(function(x){ x.classList.toggle("on", x.getAttribute("data-tab")===TAB); });
 }
