@@ -392,17 +392,19 @@ function viewChallenge(){
 function viewEnglish(){
   var e = (S && S.english) || null;
   if(!e) return '<div class="empty">قسم الإنجليزية ما مسجلش.</div>';
-  var day = enDay() || 1;
+  var day = enDay();
+  if(day === null) day = 1;
+  var dshow = Math.max(0, day);
   var target = e.streak_target || 90;
   var streak = enStreak();
   var today = todayKey();
   var doneToday = !!enDoneSet()[today];
   var phase = (e.phases||[]).filter(function(p){ return day >= p.from_day && day <= p.to_day; })[0] || (e.phases||[])[0] || {};
-  var month = Math.max(1, Math.ceil(day/30));
+  var month = Math.max(1, Math.ceil(Math.max(day,1)/30));
   var h = "";
 
   h += '<div class="card"><div class="row between">'+
-    '<div><div class="big">الشهر '+arNum(month)+' · النهار '+arNum(Math.max(day,0))+'</div>'+
+    '<div><div class="big">الشهر '+arNum(month)+' · النهار '+arNum(dshow)+'</div>'+
     '<div class="mut small">'+esc(phase.name||"")+'</div></div>'+
     '<div style="text-align:left"><div class="small mut">الستريك</div>'+
     '<div style="font-size:21px;font-weight:800">'+arNum(streak)+'<span class="mut" style="font-size:12px"> / '+arNum(target)+'</span></div></div></div>'+
