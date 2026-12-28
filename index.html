@@ -213,7 +213,7 @@ function viewToday(){
   var lc = liveChannels();
   var h = "";
   var stale = L && L.generated_at ? (Date.now()-new Date(L.generated_at).getTime())/3600000 : 99;
-  if(stale > 3) h += '<div class="banner">البيانات ديال يوتيوب قديمة (' + rel(L&&L.generated_at) + '). جرّب التحديث، ولا شوف الـAction فـGitHub.</div>';
+  if(stale >= 3) h += '<div class="banner">البيانات ديال يوتيوب قديمة (' + rel(L&&L.generated_at) + '). جرّب التحديث، ولا شوف الـAction فـGitHub.</div>';
 
   h += '<div class="card"><div class="row between" style="margin-bottom:6px"><h2 style="margin:0">كيصاوب اليوم</h2><span class="pill">' + esc(arDate(new Date())) + '</span></div>';
   if(!chans.length) h += '<div class="empty">ما كاينش داتا.</div>';
