@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:31:23.042Z",
+  "generated_at": "2026-12-28T15:34:36.723Z",
   "channels": [
     {
       "key": "zekaa",
@@ -16,7 +16,7 @@
           "id": "5gEFQQaO4OM",
           "title": "برمج الإيميل على 8 بلا ما تفيق | Gmail Schedule send",
           "published": "2026-12-28T11:00:09+00:00",
-          "views": 0
+          "views": 10
         },
         {
           "id": "_F7qaA3Ufg4",
@@ -106,7 +106,7 @@
       "subs": 4,
       "videos_total": 29,
       "published_today": 3,
-      "views_today": 36
+      "views_today": 46
     },
     {
       "key": "sticklife",
@@ -117,13 +117,13 @@
           "id": "LLHQ9wGjjS0",
           "title": "الخصم الزمني المفرط: 202 من 710 خداو القرار، وربحو 81 نقطة",
           "published": "2026-12-28T11:00:16+00:00",
-          "views": 57
+          "views": 84
         },
         {
           "id": "U4qKUxfPdLM",
           "title": "علاش السلعة المزيانة كتخرج من السوق؟",
           "published": "2026-12-27T20:00:36+00:00",
-          "views": 52
+          "views": 51
         },
         {
           "id": "vjVBjpDBf4Y",
@@ -147,7 +147,7 @@
           "id": "wbNAlH9UntY",
           "title": "الدراسة اللي تحيدت",
           "published": "2026-12-26T19:21:40+00:00",
-          "views": 97
+          "views": 98
         },
         {
           "id": "Oh4B7fifclY",
@@ -208,12 +208,12 @@
         "id": "LLHQ9wGjjS0",
         "title": "الخصم الزمني المفرط: 202 من 710 خداو القرار، وربحو 81 نقطة",
         "published": "2026-12-28T11:00:16+00:00",
-        "views": 57
+        "views": 84
       },
       "subs": 7,
       "videos_total": 26,
       "published_today": 1,
-      "views_today": 57
+      "views_today": 84
     },
     {
       "key": "hikaya",
@@ -224,7 +224,7 @@
           "id": "KQhrkP2Za-E",
           "title": "20 دقيقة فالنهار كتبدل كولشي",
           "published": "2026-12-27T17:00:20+00:00",
-          "views": 52
+          "views": 53
         },
         {
           "id": "5DRQo9B1pNU",
@@ -297,7 +297,7 @@
         "id": "KQhrkP2Za-E",
         "title": "20 دقيقة فالنهار كتبدل كولشي",
         "published": "2026-12-27T17:00:20+00:00",
-        "views": 52
+        "views": 53
       },
       "subs": 11,
       "videos_total": 12,
@@ -313,14 +313,14 @@
           "id": "IqdsQBzmCfM",
           "title": "زرافة: خمسة أمتار ونصف من الهندسة — واش تقدر تبنيها؟",
           "published": "2026-12-27T20:00:25+00:00",
-          "views": 294
+          "views": 293
         }
       ],
       "latest": {
         "id": "IqdsQBzmCfM",
         "title": "زرافة: خمسة أمتار ونصف من الهندسة — واش تقدر تبنيها؟",
         "published": "2026-12-27T20:00:25+00:00",
-        "views": 294
+        "views": 293
       },
       "subs": 1,
       "videos_total": 1,
@@ -383,7 +383,7 @@
       {
         "name": "lawhati-4k7q",
         "private": false,
-        "updated_at": "2026-12-28T15:28:52Z"
+        "updated_at": "2026-12-28T15:33:25Z"
       },
       {
         "name": "channel-pages",
@@ -431,7 +431,7 @@
     },
     "قرطاس": {
       "ok": true,
-      "note": "3/3 منتوج متاح"
+      "note": "3/3 منتوجات متاحة"
     },
     "جيتهاب": {
       "ok": true,
