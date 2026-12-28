@@ -1,0 +1,44 @@
+name: refresh
+
+on:
+  schedule:
+    - cron: "5 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "data/state.json"
+      - ".github/workflows/refresh.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Fetch live data
+        env:
+          GH_READ_TOKEN: ${{ secrets.GH_READ_TOKEN }}
+        run: node scripts/fetch.mjs
+      - name: Commit if changed
+        run: |
+          git config user.name "lawhati-bot"
+          git config user.email "lawhati-bot@users.noreply.github.com"
+          if git diff --quiet -- data/live.json; then
+            echo "no change"
+            exit 0
+          fi
+          git add data/live.json
+          git commit -m "data: refresh $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
