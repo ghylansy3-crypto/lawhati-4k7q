@@ -171,6 +171,10 @@ function nfmt(n){
   if(n>=1000) return (n/1000).toFixed(1).replace(".0","")+" ألف";
   return String(n);
 }
+function arNum(n){
+  var m="٠١٢٣٤٥٦٧٨٩";
+  return String(n).split("").map(function(c){ return /[0-9]/.test(c) ? m[+c] : c; }).join("");
+}
 function store(k,v){ try{ if(v===undefined) return localStorage.getItem(k); localStorage.setItem(k,v); }catch(e){ return null; } }
 
 /* ---------- data ---------- */
@@ -218,7 +222,8 @@ function viewToday(){
   h += '</div>';
 
   var asks = (S&&S.asks)||[];
-  h += '<div class="card"><h2>كيتسالى منك <span class="sub">'+asks.filter(function(a){return !store("ask:"+a.id);}).length+' باقين</span></h2>';
+  var left = asks.filter(function(a){ return !store("ask:"+a.id); }).length;
+  h += '<div class="card"><h2>كيتسالى منك <span class="sub">'+(left===0 ? "والو" : arNum(left)+(left===1?" باقي":" باقين"))+'</span></h2>';
   if(!asks.length) h += '<div class="empty">والو دابا.</div>';
   asks.forEach(function(a){
     var done = !!store("ask:"+a.id);
