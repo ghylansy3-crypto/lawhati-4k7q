@@ -131,7 +131,7 @@ for (const ch of CHANNELS) {
 let qirtas = null;
 try {
   qirtas = await qirtasData(state);
-  sources["قرطاس"] = { ok: qirtas.ok, note: `${qirtas.products.filter(p => p.live).length}/${qirtas.products.length} منتوج متاح` };
+  sources["قرطاس"] = { ok: qirtas.ok, note: `${qirtas.products.filter(p => p.live).length}/${qirtas.products.length} منتوجات متاحة` };
 } catch (err) { sources["قرطاس"] = { ok: false, note: String(err.message || err) }; }
 
 let github = null;

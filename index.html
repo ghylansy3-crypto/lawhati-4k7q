@@ -267,8 +267,13 @@ function viewProjects(){
   if(!ps.length) return '<div class="empty">ما كاينينش مشاريع.</div>';
   ps.forEach(function(p){
     var cls = p.status_class || "info";
+    var stTxt = p.status;
+    if(p.key === "challenge" && S && S.challenge){
+      var dnum = challengeDay();
+      if(dnum && dnum >= 1) stTxt = "نهار " + dnum;
+    }
     h += '<div class="card proj">'+
-      '<div class="top"><span class="name">'+esc(p.name)+'</span><span class="pill '+esc(cls)+'">'+esc(p.status)+'</span></div>'+
+      '<div class="top"><span class="name">'+esc(p.name)+'</span><span class="pill '+esc(cls)+'">'+esc(stTxt)+'</span></div>'+
       '<div class="ln"><b>آخر شي</b><span>'+esc(p.last)+'</span></div>'+
       '<div class="ln"><b>الجاي</b><span>'+esc(p.next)+'</span></div>'+
       (p.link ? '<a class="go" href="'+esc(p.link.url)+'" target="_blank" rel="noopener">'+esc(p.link.label||"فتح")+'</a>' : '')+
