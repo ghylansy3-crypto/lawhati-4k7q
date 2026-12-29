@@ -1,11 +1,17 @@
 {
-  "generated_at": "2026-12-29T16:28:27.612Z",
+  "generated_at": "2026-12-29T22:39:50.020Z",
   "channels": [
     {
       "key": "zekaa",
       "name": "ذكاء بالعربي",
       "url": "https://www.youtube.com/@zekaa-bilarabi",
       "videos": [
+        {
+          "id": "pyJBGlKyHco",
+          "title": "الغلط نقص 37 نقطة، والثمن نقص للنص",
+          "published": "2026-12-29T18:00:00+00:00",
+          "views": 0
+        },
         {
           "id": "M5_jfihgshk",
           "title": "وصف واحد، وصورة كتخرج بحالك",
@@ -22,19 +28,19 @@
           "id": "5gEFQQaO4OM",
           "title": "برمج الإيميل على 8 بلا ما تفيق | Gmail Schedule send",
           "published": "2026-12-28T11:00:09+00:00",
-          "views": 23
+          "views": 24
         },
         {
           "id": "_F7qaA3Ufg4",
           "title": "Gmail Confidential Mode كيعطل التحويل، ما كيمنعش screenshot",
           "published": "2026-12-28T10:00:30+00:00",
-          "views": 14
+          "views": 15
         },
         {
           "id": "r8NRdTQxmKo",
           "title": "المكالمة اللي ما تسجلتش، ما كانتش",
           "published": "2026-12-27T20:00:04+00:00",
-          "views": 19
+          "views": 21
         },
         {
           "id": "teDvFpOIxGg",
@@ -46,13 +52,13 @@
           "id": "SF-DP9sraZs",
           "title": "مكالمة كتسجل وكتكتب بوحدها",
           "published": "2026-12-26T20:00:09+00:00",
-          "views": 71
+          "views": 72
         },
         {
           "id": "Z6aIR5AMyvA",
           "title": "شارك الشاشة وسول.. وهو كيشوف المشكل",
           "published": "2026-12-26T10:00:28+00:00",
-          "views": 21
+          "views": 22
         },
         {
           "id": "aqYSnI9_L7c",
@@ -64,7 +70,7 @@
           "id": "pLvXAhtxyk0",
           "title": "Copilot كيكتب ليك مسودة من الصفر فـWord، ولكن خاصك تراجع وراها",
           "published": "2026-12-25T20:00:05+00:00",
-          "views": 43
+          "views": 44
         },
         {
           "id": "k4eWBuOsXu4",
@@ -89,23 +95,17 @@
           "title": "واتساب ولّى فيه مساعد AI",
           "published": "2026-12-23T18:00:36+00:00",
           "views": 83
-        },
-        {
-          "id": "ZB9-V6aAhO4",
-          "title": "واش الذكاء الاصطناعي غادي يقطع الرزق؟ الأرقام الرسمية ديال 2030",
-          "published": "2026-12-23T17:00:23+00:00",
-          "views": 33
         }
       ],
       "latest": {
-        "id": "M5_jfihgshk",
-        "title": "وصف واحد، وصورة كتخرج بحالك",
-        "published": "2026-12-29T10:00:27+00:00",
-        "views": 37
+        "id": "pyJBGlKyHco",
+        "title": "الغلط نقص 37 نقطة، والثمن نقص للنص",
+        "published": "2026-12-29T18:00:00+00:00",
+        "views": 0
       },
-      "subs": 4,
-      "videos_total": 30,
-      "published_today": 1,
+      "subs": 5,
+      "videos_total": 31,
+      "published_today": 2,
       "views_today": 37
     },
     {
@@ -113,6 +113,18 @@
       "name": "ستيك لايف",
       "url": "https://www.youtube.com/@sticklife_ma",
       "videos": [
+        {
+          "id": "pGMUBZ6pSgY",
+          "title": "أثر السلطة: 26 من 40 كملو حتى الآخر",
+          "published": "2026-12-29T21:00:32+00:00",
+          "views": 3
+        },
+        {
+          "id": "bxBokfwlj_4",
+          "title": "فين كتمشي فلوسك فآخر الشهر؟ #Shorts",
+          "published": "2026-12-29T20:14:33+00:00",
+          "views": 11
+        },
         {
           "id": "wcwnrn_Jz2c",
           "title": "الوهم النقدي: 38 فالمية مقابل 78 فالمية — نفس الخسارة، جوج سيناريوهات",
@@ -129,7 +141,7 @@
           "id": "b_OUIjAC_tk",
           "title": "علاش الشركة كتغلي عليك حيت ما تقدرش تمشي؟",
           "published": "2026-12-28T17:00:23+00:00",
-          "views": 368
+          "views": 374
         },
         {
           "id": "LLHQ9wGjjS0",
@@ -141,19 +153,19 @@
           "id": "U4qKUxfPdLM",
           "title": "علاش السلعة المزيانة كتخرج من السوق؟",
           "published": "2026-12-27T20:00:36+00:00",
-          "views": 56
+          "views": 57
         },
         {
           "id": "vjVBjpDBf4Y",
           "title": "ربط المتعة بالواجب",
           "published": "2026-12-27T18:00:26+00:00",
-          "views": 20
+          "views": 25
         },
         {
           "id": "u03jS509AKs",
           "title": "كتخلص الاشتراك وعمرك ما كتمشى؟",
           "published": "2026-12-27T17:00:34+00:00",
-          "views": 125
+          "views": 126
         },
         {
           "id": "fzpS4vavsCo",
@@ -177,7 +189,7 @@
           "id": "5RRqfDre6rM",
           "title": "22 رابح فاللوطري.. وفرحهم بحال اللي ما ربحش",
           "published": "2026-12-25T20:00:17+00:00",
-          "views": 220
+          "views": 218
         },
         {
           "id": "9vHZF-T4c1A",
@@ -190,30 +202,18 @@
           "title": "411 بيزو زيادة فالعام.. حيت الفلوس مقفولة",
           "published": "2026-12-24T20:00:38+00:00",
           "views": 160
-        },
-        {
-          "id": "slADkVd6X0w",
-          "title": "نفس الحبة، غير الثمن: 85% حسو بفرق ملي حسبوها غالية، و61% ملي حسبوها رخيصة.",
-          "published": "2026-12-24T17:00:39+00:00",
-          "views": 681
-        },
-        {
-          "id": "oHom2ckpjiU",
-          "title": "شحال خاصك باش تعيش من بعد ما تحبس الخدمة؟ | التقاعد فالمغرب: CNSS، RCAR، وقاعدة 4 فالمية",
-          "published": "2026-12-23T20:00:22+00:00",
-          "views": 68
         }
       ],
       "latest": {
-        "id": "wcwnrn_Jz2c",
-        "title": "الوهم النقدي: 38 فالمية مقابل 78 فالمية — نفس الخسارة، جوج سيناريوهات",
-        "published": "2026-12-28T21:00:34+00:00",
-        "views": 101
+        "id": "pGMUBZ6pSgY",
+        "title": "أثر السلطة: 26 من 40 كملو حتى الآخر",
+        "published": "2026-12-29T21:00:32+00:00",
+        "views": 3
       },
       "subs": 8,
-      "videos_total": 29,
-      "published_today": 0,
-      "views_today": 0
+      "videos_total": 31,
+      "published_today": 2,
+      "views_today": 14
     },
     {
       "key": "hikaya",
@@ -221,16 +221,22 @@
       "url": "https://www.youtube.com/@hikaya.ma.darija",
       "videos": [
         {
+          "id": "ygQpWOTOURE",
+          "title": "الانتكاسة ماشي رجوع للصفر | حكاية",
+          "published": "2026-12-29T17:00:07+00:00",
+          "views": 27
+        },
+        {
           "id": "XhHIK9WYLts",
           "title": "اللي كيتقاس كيتبدل | حكاية",
           "published": "2026-12-28T17:00:22+00:00",
-          "views": 73
+          "views": 87
         },
         {
           "id": "KQhrkP2Za-E",
           "title": "20 دقيقة فالنهار كتبدل كولشي",
           "published": "2026-12-27T17:00:20+00:00",
-          "views": 57
+          "views": 60
         },
         {
           "id": "5DRQo9B1pNU",
@@ -300,15 +306,15 @@
         }
       ],
       "latest": {
-        "id": "XhHIK9WYLts",
-        "title": "اللي كيتقاس كيتبدل | حكاية",
-        "published": "2026-12-28T17:00:22+00:00",
-        "views": 73
+        "id": "ygQpWOTOURE",
+        "title": "الانتكاسة ماشي رجوع للصفر | حكاية",
+        "published": "2026-12-29T17:00:07+00:00",
+        "views": 27
       },
       "subs": 11,
-      "videos_total": 13,
-      "published_today": 0,
-      "views_today": 0
+      "videos_total": 14,
+      "published_today": 1,
+      "views_today": 27
     },
     {
       "key": "handasa",
@@ -364,25 +370,25 @@
         "name": "slot-runner",
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-29T16:25:30Z"
+        "created_at": "2026-12-29T22:20:17Z"
       },
       {
         "name": "selfrun",
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-29T16:25:20Z"
+        "created_at": "2026-12-29T22:20:07Z"
       },
       {
-        "name": "render",
+        "name": "slot-runner",
         "status": "completed",
-        "conclusion": "failure",
-        "created_at": "2026-12-29T15:10:16Z"
+        "conclusion": "success",
+        "created_at": "2026-12-29T20:54:39Z"
       },
       {
-        "name": "render",
+        "name": "selfrun",
         "status": "completed",
-        "conclusion": "failure",
-        "created_at": "2026-12-29T15:04:58Z"
+        "conclusion": "success",
+        "created_at": "2026-12-29T17:12:31Z"
       }
     ],
     "repos": [
@@ -421,15 +427,15 @@
   "sources": {
     "ذكاء بالعربي": {
       "ok": true,
-      "note": "1 اليوم · 4 مشترك"
+      "note": "2 اليوم · 5 مشترك"
     },
     "ستيك لايف": {
       "ok": true,
-      "note": "0 اليوم · 8 مشترك"
+      "note": "2 اليوم · 8 مشترك"
     },
     "حكاية": {
       "ok": true,
-      "note": "0 اليوم · 11 مشترك"
+      "note": "1 اليوم · 11 مشترك"
     },
     "هندسة الحياة": {
       "ok": true,
