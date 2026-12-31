@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:22:37.006Z",
+  "generated_at": "2026-12-31T00:58:12.109Z",
   "channels": [
     {
       "key": "zekaa",
@@ -7,10 +7,16 @@
       "url": "https://www.youtube.com/@zekaa-bilarabi",
       "videos": [
         {
+          "id": "dwILJC8y_nU",
+          "title": "واش ChatGPT كيتفكرك؟ Memory كتحفظ تعليماتك — وكيفاش تحيدها",
+          "published": "2026-12-30T20:00:17+00:00",
+          "views": 104
+        },
+        {
           "id": "gRW-W6swU0M",
           "title": "جوج صور كيتشابهو. وحدة مزيفة. واش كتعرف أشمن؟",
           "published": "2026-12-30T18:00:20+00:00",
-          "views": 0
+          "views": 26
         },
         {
           "id": "zGSo-VsmMuw",
@@ -89,24 +95,18 @@
           "title": "Copilot فExcel: سول بالدارجة وكيعطيك الجدول",
           "published": "2026-12-24T20:00:19+00:00",
           "views": 30
-        },
-        {
-          "id": "r05G2TqrfGQ",
-          "title": "Siri مقابل ChatGPT: شكون جاوب مزيان؟",
-          "published": "2026-12-24T18:00:25+00:00",
-          "views": 52
         }
       ],
       "latest": {
-        "id": "gRW-W6swU0M",
-        "title": "جوج صور كيتشابهو. وحدة مزيفة. واش كتعرف أشمن؟",
-        "published": "2026-12-30T18:00:20+00:00",
-        "views": 0
+        "id": "dwILJC8y_nU",
+        "title": "واش ChatGPT كيتفكرك؟ Memory كتحفظ تعليماتك — وكيفاش تحيدها",
+        "published": "2026-12-30T20:00:17+00:00",
+        "views": 104
       },
       "subs": 5,
-      "videos_total": 33,
-      "published_today": 2,
-      "views_today": 32
+      "videos_total": 34,
+      "published_today": 0,
+      "views_today": 0
     },
     {
       "key": "sticklife",
@@ -114,22 +114,28 @@
       "url": "https://www.youtube.com/@sticklife_ma",
       "videos": [
         {
+          "id": "wdzsUWNulnA",
+          "title": "أثر المعاملة بالمثل: 19 فالمية، 20 فالمية، 22 فالمية",
+          "published": "2026-12-30T21:00:12+00:00",
+          "views": 123
+        },
+        {
           "id": "Kcriqheh8rw",
           "title": "كتفيق الصباح وكتقول صافي!",
           "published": "2026-12-30T18:00:25+00:00",
-          "views": 4
+          "views": 40
         },
         {
           "id": "QTP2eA_AjzY",
           "title": "الترتيب أهم من المبلغ",
           "published": "2026-12-30T17:00:16+00:00",
-          "views": 52
+          "views": 72
         },
         {
           "id": "pGMUBZ6pSgY",
           "title": "أثر السلطة: 26 من 40 كملو حتى الآخر",
           "published": "2026-12-29T21:00:32+00:00",
-          "views": 48
+          "views": 49
         },
         {
           "id": "bxBokfwlj_4",
@@ -141,7 +147,7 @@
           "id": "wcwnrn_Jz2c",
           "title": "الوهم النقدي: 38 فالمية مقابل 78 فالمية — نفس الخسارة، جوج سيناريوهات",
           "published": "2026-12-28T21:00:34+00:00",
-          "views": 105
+          "views": 106
         },
         {
           "id": "tgtsaA23adY",
@@ -196,24 +202,18 @@
           "title": "قانون فيبلن: العرس اللي كتديرو للناس، ماشي ليك",
           "published": "2026-12-26T19:00:35+00:00",
           "views": 25
-        },
-        {
-          "id": "5RRqfDre6rM",
-          "title": "22 رابح فاللوطري.. وفرحهم بحال اللي ما ربحش",
-          "published": "2026-12-25T20:00:17+00:00",
-          "views": 218
         }
       ],
       "latest": {
-        "id": "Kcriqheh8rw",
-        "title": "كتفيق الصباح وكتقول صافي!",
-        "published": "2026-12-30T18:00:25+00:00",
-        "views": 4
+        "id": "wdzsUWNulnA",
+        "title": "أثر المعاملة بالمثل: 19 فالمية، 20 فالمية، 22 فالمية",
+        "published": "2026-12-30T21:00:12+00:00",
+        "views": 123
       },
       "subs": 8,
-      "videos_total": 33,
-      "published_today": 2,
-      "views_today": 56
+      "videos_total": 34,
+      "published_today": 0,
+      "views_today": 0
     },
     {
       "key": "hikaya",
@@ -224,13 +224,13 @@
           "id": "cClS8aWPNsw",
           "title": "النتيجة كتجي متأخرة | حكاية",
           "published": "2026-12-30T17:00:17+00:00",
-          "views": 7
+          "views": 110
         },
         {
           "id": "ygQpWOTOURE",
           "title": "الانتكاسة ماشي رجوع للصفر | حكاية",
           "published": "2026-12-29T17:00:07+00:00",
-          "views": 63
+          "views": 76
         },
         {
           "id": "XhHIK9WYLts",
@@ -284,7 +284,7 @@
           "id": "1SfJK2sAwKI",
           "title": "ابدا دابا، ماشي من غدا",
           "published": "2026-12-23T18:00:19+00:00",
-          "views": 134
+          "views": 136
         },
         {
           "id": "KUc1AUkwjSY",
@@ -315,18 +315,24 @@
         "id": "cClS8aWPNsw",
         "title": "النتيجة كتجي متأخرة | حكاية",
         "published": "2026-12-30T17:00:17+00:00",
-        "views": 7
+        "views": 110
       },
-      "subs": 11,
+      "subs": 12,
       "videos_total": 15,
-      "published_today": 1,
-      "views_today": 7
+      "published_today": 0,
+      "views_today": 0
     },
     {
       "key": "handasa",
       "name": "هندسة الحياة",
       "url": "https://www.youtube.com/@handasat.alhayah",
       "videos": [
+        {
+          "id": "-Y4ew5zTWK0",
+          "title": "التمساح: أقوى قضمة مقاسة مباشرة في حيوان حي — 16,414 نيوتن",
+          "published": "2026-12-30T20:00:20+00:00",
+          "views": 406
+        },
         {
           "id": "IqdsQBzmCfM",
           "title": "زرافة: خمسة أمتار ونصف من الهندسة — واش تقدر تبنيها؟",
@@ -335,13 +341,13 @@
         }
       ],
       "latest": {
-        "id": "IqdsQBzmCfM",
-        "title": "زرافة: خمسة أمتار ونصف من الهندسة — واش تقدر تبنيها؟",
-        "published": "2026-12-27T20:00:25+00:00",
-        "views": 306
+        "id": "-Y4ew5zTWK0",
+        "title": "التمساح: أقوى قضمة مقاسة مباشرة في حيوان حي — 16,414 نيوتن",
+        "published": "2026-12-30T20:00:20+00:00",
+        "views": 406
       },
       "subs": 1,
-      "videos_total": 1,
+      "videos_total": 2,
       "published_today": 0,
       "views_today": 0
     }
@@ -376,25 +382,25 @@
         "name": "slot-runner",
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-30T17:56:49Z"
+        "created_at": "2026-12-30T23:29:20Z"
       },
       {
         "name": "selfrun",
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-30T17:56:39Z"
-      },
-      {
-        "name": "selfrun",
-        "status": "completed",
-        "conclusion": "failure",
-        "created_at": "2026-12-30T16:57:52Z"
+        "created_at": "2026-12-30T23:29:04Z"
       },
       {
         "name": "slot-runner",
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-30T16:44:27Z"
+        "created_at": "2026-12-30T22:36:41Z"
+      },
+      {
+        "name": "slot-runner",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-12-30T17:56:49Z"
       }
     ],
     "repos": [
@@ -433,15 +439,15 @@
   "sources": {
     "ذكاء بالعربي": {
       "ok": true,
-      "note": "2 اليوم · 5 مشترك"
+      "note": "0 اليوم · 5 مشترك"
     },
     "ستيك لايف": {
       "ok": true,
-      "note": "2 اليوم · 8 مشترك"
+      "note": "0 اليوم · 8 مشترك"
     },
     "حكاية": {
       "ok": true,
-      "note": "1 اليوم · 11 مشترك"
+      "note": "0 اليوم · 12 مشترك"
     },
     "هندسة الحياة": {
       "ok": true,
