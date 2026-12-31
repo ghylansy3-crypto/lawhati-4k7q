@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:15:42.447Z",
+  "generated_at": "2026-12-31T22:36:02.998Z",
   "channels": [
     {
       "key": "zekaa",
@@ -7,22 +7,28 @@
       "url": "https://www.youtube.com/@zekaa-bilarabi",
       "videos": [
         {
+          "id": "q55D-3wP-7I",
+          "title": "5 بروجيكتات فابور فـClaude — رفع الملفات مرة وحدة",
+          "published": "2026-12-31T18:00:26+00:00",
+          "views": 192
+        },
+        {
           "id": "nIgVCV3TOq0",
           "title": "ChatGPT Voice: النص ما كيكونش حرفي ديما",
           "published": "2026-12-31T10:00:39+00:00",
-          "views": 60
+          "views": 90
         },
         {
           "id": "dwILJC8y_nU",
           "title": "واش ChatGPT كيتفكرك؟ Memory كتحفظ تعليماتك — وكيفاش تحيدها",
           "published": "2026-12-30T20:00:17+00:00",
-          "views": 109
+          "views": 105
         },
         {
           "id": "gRW-W6swU0M",
           "title": "جوج صور كيتشابهو. وحدة مزيفة. واش كتعرف أشمن؟",
           "published": "2026-12-30T18:00:20+00:00",
-          "views": 31
+          "views": 34
         },
         {
           "id": "zGSo-VsmMuw",
@@ -89,24 +95,18 @@
           "title": "كلمة السر ديالك، واش بقات ضرورية؟",
           "published": "2026-12-26T01:47:34+00:00",
           "views": 76
-        },
-        {
-          "id": "pLvXAhtxyk0",
-          "title": "Copilot كيكتب مسودة فـWord، ولكن راجع وراها",
-          "published": "2026-12-25T20:00:05+00:00",
-          "views": 47
         }
       ],
       "latest": {
-        "id": "nIgVCV3TOq0",
-        "title": "ChatGPT Voice: النص ما كيكونش حرفي ديما",
-        "published": "2026-12-31T10:00:39+00:00",
-        "views": 60
+        "id": "q55D-3wP-7I",
+        "title": "5 بروجيكتات فابور فـClaude — رفع الملفات مرة وحدة",
+        "published": "2026-12-31T18:00:26+00:00",
+        "views": 192
       },
       "subs": 5,
-      "videos_total": 35,
-      "published_today": 1,
-      "views_today": 60
+      "videos_total": 36,
+      "published_today": 2,
+      "views_today": 282
     },
     {
       "key": "sticklife",
@@ -114,10 +114,28 @@
       "url": "https://www.youtube.com/@sticklife_ma",
       "videos": [
         {
+          "id": "4ePN8dlkHfQ",
+          "title": "أثر الإعجاب: نفس المنتوج، ربع زيادة فالشراء",
+          "published": "2026-12-31T21:00:25+00:00",
+          "views": 1
+        },
+        {
+          "id": "TjG44Cj6Epc",
+          "title": "قانون هيك: واش كثرة الاختيارات كتقتل البيع؟",
+          "published": "2026-12-31T19:00:06+00:00",
+          "views": 72
+        },
+        {
+          "id": "2kj-OJxKmBc",
+          "title": "علاش الباك كيبيع أكثر من القطعة بوحدها؟",
+          "published": "2026-12-31T18:00:31+00:00",
+          "views": 61
+        },
+        {
           "id": "wdzsUWNulnA",
           "title": "أثر المعاملة بالمثل: 19 فالمية، 20 فالمية، 22 فالمية",
           "published": "2026-12-30T21:00:12+00:00",
-          "views": 144
+          "views": 143
         },
         {
           "id": "Kcriqheh8rw",
@@ -135,7 +153,7 @@
           "id": "pGMUBZ6pSgY",
           "title": "أثر السلطة: 26 من 40 كملو حتى الآخر",
           "published": "2026-12-29T21:00:32+00:00",
-          "views": 54
+          "views": 55
         },
         {
           "id": "bxBokfwlj_4",
@@ -184,36 +202,18 @@
           "title": "كتخلص الاشتراك وعمرك ما كتمشى؟",
           "published": "2026-12-27T17:00:34+00:00",
           "views": 126
-        },
-        {
-          "id": "fzpS4vavsCo",
-          "title": "اللي كيربح المزاد غالباً كيدفع أكثر من الثمن",
-          "published": "2026-12-26T20:00:29+00:00",
-          "views": 130
-        },
-        {
-          "id": "wbNAlH9UntY",
-          "title": "الدراسة اللي تحيدت",
-          "published": "2026-12-26T19:21:40+00:00",
-          "views": 98
-        },
-        {
-          "id": "Oh4B7fifclY",
-          "title": "قانون فيبلن: العرس اللي كتديرو للناس، ماشي ليك",
-          "published": "2026-12-26T19:00:35+00:00",
-          "views": 25
         }
       ],
       "latest": {
-        "id": "wdzsUWNulnA",
-        "title": "أثر المعاملة بالمثل: 19 فالمية، 20 فالمية، 22 فالمية",
-        "published": "2026-12-30T21:00:12+00:00",
-        "views": 144
+        "id": "4ePN8dlkHfQ",
+        "title": "أثر الإعجاب: نفس المنتوج، ربع زيادة فالشراء",
+        "published": "2026-12-31T21:00:25+00:00",
+        "views": 1
       },
       "subs": 8,
-      "videos_total": 34,
-      "published_today": 0,
-      "views_today": 0
+      "videos_total": 37,
+      "published_today": 3,
+      "views_today": 134
     },
     {
       "key": "hikaya",
@@ -221,16 +221,22 @@
       "url": "https://www.youtube.com/@hikaya.ma.darija",
       "videos": [
         {
+          "id": "7rtivcQOJ70",
+          "title": "السكرول ماشي راحة | حكاية",
+          "published": "2026-12-31T17:00:02+00:00",
+          "views": 23
+        },
+        {
           "id": "cClS8aWPNsw",
           "title": "النتيجة كتجي متأخرة | حكاية",
           "published": "2026-12-30T17:00:17+00:00",
-          "views": 146
+          "views": 155
         },
         {
           "id": "ygQpWOTOURE",
           "title": "الانتكاسة ماشي رجوع للصفر | حكاية",
           "published": "2026-12-29T17:00:07+00:00",
-          "views": 83
+          "views": 88
         },
         {
           "id": "XhHIK9WYLts",
@@ -303,24 +309,18 @@
           "title": "3 أيام؟ ولا 3 سيمانات؟ | مغالطة التخطيط",
           "published": "2026-12-21T18:00:27+00:00",
           "views": 129
-        },
-        {
-          "id": "6dEfUrdYO3c",
-          "title": "الثقة في النفس ماشي هي اللي كتعطيك القدرة",
-          "published": "2026-12-20T04:15:19+00:00",
-          "views": 864
         }
       ],
       "latest": {
-        "id": "cClS8aWPNsw",
-        "title": "النتيجة كتجي متأخرة | حكاية",
-        "published": "2026-12-30T17:00:17+00:00",
-        "views": 146
+        "id": "7rtivcQOJ70",
+        "title": "السكرول ماشي راحة | حكاية",
+        "published": "2026-12-31T17:00:02+00:00",
+        "views": 23
       },
       "subs": 12,
-      "videos_total": 15,
-      "published_today": 0,
-      "views_today": 0
+      "videos_total": 16,
+      "published_today": 1,
+      "views_today": 23
     },
     {
       "key": "handasa",
@@ -331,7 +331,7 @@
           "id": "-Y4ew5zTWK0",
           "title": "التمساح: أقوى قضمة مقاسة مباشرة في حيوان حي — 16,414 نيوتن",
           "published": "2026-12-30T20:00:20+00:00",
-          "views": 510
+          "views": 544
         },
         {
           "id": "IqdsQBzmCfM",
@@ -344,7 +344,7 @@
         "id": "-Y4ew5zTWK0",
         "title": "التمساح: أقوى قضمة مقاسة مباشرة في حيوان حي — 16,414 نيوتن",
         "published": "2026-12-30T20:00:20+00:00",
-        "views": 510
+        "views": 544
       },
       "subs": 1,
       "videos_total": 2,
@@ -379,28 +379,28 @@
   "github": {
     "runs": [
       {
-        "name": "selfrun",
-        "status": "completed",
-        "conclusion": "success",
-        "created_at": "2026-12-31T12:34:29Z"
-      },
-      {
-        "name": "selfrun",
+        "name": "pipeline-auto",
         "status": "completed",
         "conclusion": "failure",
-        "created_at": "2026-12-31T12:05:27Z"
+        "created_at": "2026-12-31T18:55:25Z"
       },
       {
         "name": "slot-runner",
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-31T12:00:05Z"
+        "created_at": "2026-12-31T18:55:16Z"
       },
       {
-        "name": "selfrun",
+        "name": "pipeline-auto",
         "status": "completed",
-        "conclusion": "success",
-        "created_at": "2026-12-31T11:59:55Z"
+        "conclusion": "failure",
+        "created_at": "2026-12-31T18:52:36Z"
+      },
+      {
+        "name": "pipeline-auto",
+        "status": "completed",
+        "conclusion": "failure",
+        "created_at": "2026-12-31T18:47:11Z"
       }
     ],
     "repos": [
@@ -439,15 +439,15 @@
   "sources": {
     "ذكاء بالعربي": {
       "ok": true,
-      "note": "1 اليوم · 5 مشترك"
+      "note": "2 اليوم · 5 مشترك"
     },
     "ستيك لايف": {
       "ok": true,
-      "note": "0 اليوم · 8 مشترك"
+      "note": "3 اليوم · 8 مشترك"
     },
     "حكاية": {
       "ok": true,
-      "note": "0 اليوم · 12 مشترك"
+      "note": "1 اليوم · 12 مشترك"
     },
     "هندسة الحياة": {
       "ok": true,
