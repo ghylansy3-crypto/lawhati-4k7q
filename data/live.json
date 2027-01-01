@@ -1,12 +1,108 @@
 {
-  "generated_at": "2027-01-01T03:43:01.801Z",
+  "generated_at": "2027-01-01T12:31:22.323Z",
   "channels": [
     {
       "key": "zekaa",
       "name": "ذكاء بالعربي",
       "url": "https://www.youtube.com/@zekaa-bilarabi",
-      "videos": [],
-      "error": "rss 503",
+      "videos": [
+        {
+          "id": "q55D-3wP-7I",
+          "title": "5 بروجيكتات فابور فـClaude — رفع الملفات مرة وحدة",
+          "published": "2026-12-31T18:00:26+00:00",
+          "views": 339
+        },
+        {
+          "id": "nIgVCV3TOq0",
+          "title": "ChatGPT Voice: النص ما كيكونش حرفي ديما",
+          "published": "2026-12-31T10:00:39+00:00",
+          "views": 105
+        },
+        {
+          "id": "dwILJC8y_nU",
+          "title": "واش ChatGPT كيتفكرك؟ Memory كتحفظ تعليماتك — وكيفاش تحيدها",
+          "published": "2026-12-30T20:00:17+00:00",
+          "views": 110
+        },
+        {
+          "id": "gRW-W6swU0M",
+          "title": "جوج صور كيتشابهو. وحدة مزيفة. واش كتعرف أشمن؟",
+          "published": "2026-12-30T18:00:20+00:00",
+          "views": 46
+        },
+        {
+          "id": "zGSo-VsmMuw",
+          "title": "بغيتي صورة للپوست وماشي عندك ديزاينر؟",
+          "published": "2026-12-30T10:00:26+00:00",
+          "views": 26
+        },
+        {
+          "id": "pyJBGlKyHco",
+          "title": "الغلط نقص 37 نقطة، والثمن نقص للنص",
+          "published": "2026-12-29T18:00:00+00:00",
+          "views": 29
+        },
+        {
+          "id": "M5_jfihgshk",
+          "title": "وصف واحد، وصورة كتخرج بحالك",
+          "published": "2026-12-29T10:00:27+00:00",
+          "views": 30
+        },
+        {
+          "id": "G4BkeFZ2EfQ",
+          "title": "كل ملفات المشروع فبلاصة وحدة",
+          "published": "2026-12-28T12:22:06+00:00",
+          "views": 24
+        },
+        {
+          "id": "5gEFQQaO4OM",
+          "title": "برمج الإيميل على 8 بلا ما تفيق | Gmail Schedule send",
+          "published": "2026-12-28T11:00:09+00:00",
+          "views": 27
+        },
+        {
+          "id": "_F7qaA3Ufg4",
+          "title": "Gmail Confidential Mode كيعطل التحويل، ما كيمنعش screenshot",
+          "published": "2026-12-28T10:00:30+00:00",
+          "views": 17
+        },
+        {
+          "id": "r8NRdTQxmKo",
+          "title": "المكالمة اللي ما تسجلتش، ما كانتش",
+          "published": "2026-12-27T20:00:04+00:00",
+          "views": 22
+        },
+        {
+          "id": "teDvFpOIxGg",
+          "title": "المغرب للذكاء الاصطناعي 2030: 100 مليار درهم و50 ألف منصب",
+          "published": "2026-12-27T19:00:21+00:00",
+          "views": 0
+        },
+        {
+          "id": "SF-DP9sraZs",
+          "title": "مكالمة كتسجل وكتكتب بوحدها",
+          "published": "2026-12-26T20:00:09+00:00",
+          "views": 73
+        },
+        {
+          "id": "Z6aIR5AMyvA",
+          "title": "شارك الشاشة وسول.. وهو كيشوف المشكل",
+          "published": "2026-12-26T10:00:28+00:00",
+          "views": 23
+        },
+        {
+          "id": "aqYSnI9_L7c",
+          "title": "كلمة السر ديالك، واش بقات ضرورية؟",
+          "published": "2026-12-26T01:47:34+00:00",
+          "views": 76
+        }
+      ],
+      "latest": {
+        "id": "q55D-3wP-7I",
+        "title": "5 بروجيكتات فابور فـClaude — رفع الملفات مرة وحدة",
+        "published": "2026-12-31T18:00:26+00:00",
+        "views": 339
+      },
       "subs": 5,
       "videos_total": 36,
       "published_today": 0,
@@ -21,19 +117,19 @@
           "id": "4ePN8dlkHfQ",
           "title": "أثر الإعجاب: نفس المنتوج، ربع زيادة فالشراء",
           "published": "2026-12-31T21:00:25+00:00",
-          "views": 9
+          "views": 11
         },
         {
           "id": "TjG44Cj6Epc",
           "title": "قانون هيك: واش كثرة الاختيارات كتقتل البيع؟",
           "published": "2026-12-31T19:00:06+00:00",
-          "views": 163
+          "views": 184
         },
         {
           "id": "2kj-OJxKmBc",
           "title": "علاش الباك كيبيع أكثر من القطعة بوحدها؟",
           "published": "2026-12-31T18:00:31+00:00",
-          "views": 77
+          "views": 78
         },
         {
           "id": "wdzsUWNulnA",
@@ -112,7 +208,7 @@
         "id": "4ePN8dlkHfQ",
         "title": "أثر الإعجاب: نفس المنتوج، ربع زيادة فالشراء",
         "published": "2026-12-31T21:00:25+00:00",
-        "views": 9
+        "views": 11
       },
       "subs": 8,
       "videos_total": 37,
@@ -123,8 +219,104 @@
       "key": "hikaya",
       "name": "حكاية",
       "url": "https://www.youtube.com/@hikaya.ma.darija",
-      "videos": [],
-      "error": "rss 503",
+      "videos": [
+        {
+          "id": "7rtivcQOJ70",
+          "title": "السكرول ماشي راحة | حكاية",
+          "published": "2026-12-31T17:00:02+00:00",
+          "views": 57
+        },
+        {
+          "id": "cClS8aWPNsw",
+          "title": "النتيجة كتجي متأخرة | حكاية",
+          "published": "2026-12-30T17:00:17+00:00",
+          "views": 168
+        },
+        {
+          "id": "ygQpWOTOURE",
+          "title": "الانتكاسة ماشي رجوع للصفر | حكاية",
+          "published": "2026-12-29T17:00:07+00:00",
+          "views": 88
+        },
+        {
+          "id": "XhHIK9WYLts",
+          "title": "اللي كيتقاس كيتبدل | حكاية",
+          "published": "2026-12-28T17:00:22+00:00",
+          "views": 109
+        },
+        {
+          "id": "KQhrkP2Za-E",
+          "title": "20 دقيقة فالنهار كتبدل كولشي",
+          "published": "2026-12-27T17:00:20+00:00",
+          "views": 60
+        },
+        {
+          "id": "5DRQo9B1pNU",
+          "title": "واجه الخوف، ودير الخطوة",
+          "published": "2026-12-26T17:00:35+00:00",
+          "views": 73
+        },
+        {
+          "id": "wFnin1HSOS8",
+          "title": "القراية الثانية كتنسيك | حكاية",
+          "published": "2026-12-25T19:00:26+00:00",
+          "views": 112
+        },
+        {
+          "id": "Y0ILSQZDvMc",
+          "title": "الانضباط ماشي قوة، هو نظام | حكاية",
+          "published": "2026-12-25T18:00:13+00:00",
+          "views": 7
+        },
+        {
+          "id": "b6VXmRHCILw",
+          "title": "حبس تقارن، وابدا تخدم على راسك",
+          "published": "2026-12-25T17:00:38+00:00",
+          "views": 52
+        },
+        {
+          "id": "oy06Q5Ts42M",
+          "title": "السر ديال 5 دقايق | حكاية",
+          "published": "2026-12-24T20:00:29+00:00",
+          "views": 186
+        },
+        {
+          "id": "yjPUy0wTsVE",
+          "title": "التزم بالروتين، ماشي بالمزاج",
+          "published": "2026-12-24T18:00:05+00:00",
+          "views": 111
+        },
+        {
+          "id": "1SfJK2sAwKI",
+          "title": "ابدا دابا، ماشي من غدا",
+          "published": "2026-12-23T18:00:19+00:00",
+          "views": 137
+        },
+        {
+          "id": "KUc1AUkwjSY",
+          "title": "التكرار ماشي الحماس",
+          "published": "2026-12-23T17:00:16+00:00",
+          "views": 52
+        },
+        {
+          "id": "k1hIMhJvURA",
+          "title": "11 مرة قالو ليا لا",
+          "published": "2026-12-22T18:00:28+00:00",
+          "views": 14
+        },
+        {
+          "id": "fihwtOz1G0I",
+          "title": "3 أيام؟ ولا 3 سيمانات؟ | مغالطة التخطيط",
+          "published": "2026-12-21T18:00:27+00:00",
+          "views": 129
+        }
+      ],
+      "latest": {
+        "id": "7rtivcQOJ70",
+        "title": "السكرول ماشي راحة | حكاية",
+        "published": "2026-12-31T17:00:02+00:00",
+        "views": 57
+      },
       "subs": 12,
       "videos_total": 16,
       "published_today": 0,
@@ -139,7 +331,7 @@
           "id": "-Y4ew5zTWK0",
           "title": "التمساح: أقوى قضمة مقاسة مباشرة في حيوان حي — 16,414 نيوتن",
           "published": "2026-12-30T20:00:20+00:00",
-          "views": 586
+          "views": 613
         },
         {
           "id": "IqdsQBzmCfM",
@@ -152,7 +344,7 @@
         "id": "-Y4ew5zTWK0",
         "title": "التمساح: أقوى قضمة مقاسة مباشرة في حيوان حي — 16,414 نيوتن",
         "published": "2026-12-30T20:00:20+00:00",
-        "views": 586
+        "views": 613
       },
       "subs": 1,
       "videos_total": 2,
@@ -187,28 +379,28 @@
   "github": {
     "runs": [
       {
-        "name": "pipeline-auto",
-        "status": "completed",
-        "conclusion": "failure",
-        "created_at": "2026-12-31T23:57:46Z"
-      },
-      {
-        "name": "slot-runner",
+        "name": "render-check",
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-31T23:57:34Z"
+        "created_at": "2027-01-01T10:01:27Z"
       },
       {
-        "name": "publish-long",
-        "status": "completed",
-        "conclusion": "success",
-        "created_at": "2026-12-31T23:15:36Z"
-      },
-      {
-        "name": "publish-long",
+        "name": "render-check",
         "status": "completed",
         "conclusion": "failure",
-        "created_at": "2026-12-31T23:13:50Z"
+        "created_at": "2027-01-01T09:57:14Z"
+      },
+      {
+        "name": "render-check",
+        "status": "completed",
+        "conclusion": "failure",
+        "created_at": "2027-01-01T09:54:02Z"
+      },
+      {
+        "name": "render-check",
+        "status": "completed",
+        "conclusion": "failure",
+        "created_at": "2027-01-01T09:51:10Z"
       }
     ],
     "repos": [
@@ -246,16 +438,16 @@
   },
   "sources": {
     "ذكاء بالعربي": {
-      "ok": false,
-      "note": "rss 503"
+      "ok": true,
+      "note": "0 اليوم · 5 مشترك"
     },
     "ستيك لايف": {
       "ok": true,
       "note": "0 اليوم · 8 مشترك"
     },
     "حكاية": {
-      "ok": false,
-      "note": "rss 503"
+      "ok": true,
+      "note": "0 اليوم · 12 مشترك"
     },
     "هندسة الحياة": {
       "ok": true,
