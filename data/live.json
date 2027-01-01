@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:31:22.323Z",
+  "generated_at": "2027-01-01T20:46:50.802Z",
   "channels": [
     {
       "key": "zekaa",
@@ -10,25 +10,25 @@
           "id": "q55D-3wP-7I",
           "title": "5 بروجيكتات فابور فـClaude — رفع الملفات مرة وحدة",
           "published": "2026-12-31T18:00:26+00:00",
-          "views": 339
+          "views": 331
         },
         {
           "id": "nIgVCV3TOq0",
           "title": "ChatGPT Voice: النص ما كيكونش حرفي ديما",
           "published": "2026-12-31T10:00:39+00:00",
-          "views": 105
+          "views": 124
         },
         {
           "id": "dwILJC8y_nU",
           "title": "واش ChatGPT كيتفكرك؟ Memory كتحفظ تعليماتك — وكيفاش تحيدها",
           "published": "2026-12-30T20:00:17+00:00",
-          "views": 110
+          "views": 124
         },
         {
           "id": "gRW-W6swU0M",
           "title": "جوج صور كيتشابهو. وحدة مزيفة. واش كتعرف أشمن؟",
           "published": "2026-12-30T18:00:20+00:00",
-          "views": 46
+          "views": 51
         },
         {
           "id": "zGSo-VsmMuw",
@@ -101,7 +101,7 @@
         "id": "q55D-3wP-7I",
         "title": "5 بروجيكتات فابور فـClaude — رفع الملفات مرة وحدة",
         "published": "2026-12-31T18:00:26+00:00",
-        "views": 339
+        "views": 331
       },
       "subs": 5,
       "videos_total": 36,
@@ -114,34 +114,40 @@
       "url": "https://www.youtube.com/@sticklife_ma",
       "videos": [
         {
+          "id": "W3GwBG1rGvg",
+          "title": "قاعدة 72: فوقاش كتضاعف فلوسك | 72 ÷ النسبة",
+          "published": "2027-01-01T19:00:38+00:00",
+          "views": 0
+        },
+        {
           "id": "4ePN8dlkHfQ",
           "title": "أثر الإعجاب: نفس المنتوج، ربع زيادة فالشراء",
           "published": "2026-12-31T21:00:25+00:00",
-          "views": 11
+          "views": 17
         },
         {
           "id": "TjG44Cj6Epc",
           "title": "قانون هيك: واش كثرة الاختيارات كتقتل البيع؟",
           "published": "2026-12-31T19:00:06+00:00",
-          "views": 184
+          "views": 188
         },
         {
           "id": "2kj-OJxKmBc",
           "title": "علاش الباك كيبيع أكثر من القطعة بوحدها؟",
           "published": "2026-12-31T18:00:31+00:00",
-          "views": 78
+          "views": 80
         },
         {
           "id": "wdzsUWNulnA",
           "title": "أثر المعاملة بالمثل: 19 فالمية، 20 فالمية، 22 فالمية",
           "published": "2026-12-30T21:00:12+00:00",
-          "views": 143
+          "views": 144
         },
         {
           "id": "Kcriqheh8rw",
           "title": "كتفيق الصباح وكتقول صافي!",
           "published": "2026-12-30T18:00:25+00:00",
-          "views": 49
+          "views": 51
         },
         {
           "id": "QTP2eA_AjzY",
@@ -196,23 +202,17 @@
           "title": "ربط المتعة بالواجب",
           "published": "2026-12-27T18:00:26+00:00",
           "views": 25
-        },
-        {
-          "id": "u03jS509AKs",
-          "title": "كتخلص الاشتراك وعمرك ما كتمشى؟",
-          "published": "2026-12-27T17:00:34+00:00",
-          "views": 126
         }
       ],
       "latest": {
-        "id": "4ePN8dlkHfQ",
-        "title": "أثر الإعجاب: نفس المنتوج، ربع زيادة فالشراء",
-        "published": "2026-12-31T21:00:25+00:00",
-        "views": 11
+        "id": "W3GwBG1rGvg",
+        "title": "قاعدة 72: فوقاش كتضاعف فلوسك | 72 ÷ النسبة",
+        "published": "2027-01-01T19:00:38+00:00",
+        "views": 0
       },
       "subs": 8,
-      "videos_total": 37,
-      "published_today": 0,
+      "videos_total": 38,
+      "published_today": 1,
       "views_today": 0
     },
     {
@@ -221,16 +221,34 @@
       "url": "https://www.youtube.com/@hikaya.ma.darija",
       "videos": [
         {
+          "id": "akUYnhvYTJM",
+          "title": "21 يوم ماشي هي القاعدة",
+          "published": "2027-01-01T19:00:04+00:00",
+          "views": 2
+        },
+        {
+          "id": "l6vAgf2_6EI",
+          "title": "الفلوس كتشري السعادة؟",
+          "published": "2027-01-01T18:00:31+00:00",
+          "views": 2
+        },
+        {
+          "id": "NtHFgRafxQo",
+          "title": "النوم المنتظم قبل كلشي | حكاية",
+          "published": "2027-01-01T17:00:11+00:00",
+          "views": 105
+        },
+        {
           "id": "7rtivcQOJ70",
           "title": "السكرول ماشي راحة | حكاية",
           "published": "2026-12-31T17:00:02+00:00",
-          "views": 57
+          "views": 80
         },
         {
           "id": "cClS8aWPNsw",
           "title": "النتيجة كتجي متأخرة | حكاية",
           "published": "2026-12-30T17:00:17+00:00",
-          "views": 168
+          "views": 172
         },
         {
           "id": "ygQpWOTOURE",
@@ -291,36 +309,18 @@
           "title": "ابدا دابا، ماشي من غدا",
           "published": "2026-12-23T18:00:19+00:00",
           "views": 137
-        },
-        {
-          "id": "KUc1AUkwjSY",
-          "title": "التكرار ماشي الحماس",
-          "published": "2026-12-23T17:00:16+00:00",
-          "views": 52
-        },
-        {
-          "id": "k1hIMhJvURA",
-          "title": "11 مرة قالو ليا لا",
-          "published": "2026-12-22T18:00:28+00:00",
-          "views": 14
-        },
-        {
-          "id": "fihwtOz1G0I",
-          "title": "3 أيام؟ ولا 3 سيمانات؟ | مغالطة التخطيط",
-          "published": "2026-12-21T18:00:27+00:00",
-          "views": 129
         }
       ],
       "latest": {
-        "id": "7rtivcQOJ70",
-        "title": "السكرول ماشي راحة | حكاية",
-        "published": "2026-12-31T17:00:02+00:00",
-        "views": 57
+        "id": "akUYnhvYTJM",
+        "title": "21 يوم ماشي هي القاعدة",
+        "published": "2027-01-01T19:00:04+00:00",
+        "views": 2
       },
-      "subs": 12,
-      "videos_total": 16,
-      "published_today": 0,
-      "views_today": 0
+      "subs": 13,
+      "videos_total": 19,
+      "published_today": 3,
+      "views_today": 109
     },
     {
       "key": "handasa",
@@ -331,7 +331,7 @@
           "id": "-Y4ew5zTWK0",
           "title": "التمساح: أقوى قضمة مقاسة مباشرة في حيوان حي — 16,414 نيوتن",
           "published": "2026-12-30T20:00:20+00:00",
-          "views": 613
+          "views": 642
         },
         {
           "id": "IqdsQBzmCfM",
@@ -344,7 +344,7 @@
         "id": "-Y4ew5zTWK0",
         "title": "التمساح: أقوى قضمة مقاسة مباشرة في حيوان حي — 16,414 نيوتن",
         "published": "2026-12-30T20:00:20+00:00",
-        "views": 613
+        "views": 642
       },
       "subs": 1,
       "videos_total": 2,
@@ -379,6 +379,18 @@
   "github": {
     "runs": [
       {
+        "name": "pipeline-auto",
+        "status": "completed",
+        "conclusion": "failure",
+        "created_at": "2027-01-01T14:17:58Z"
+      },
+      {
+        "name": "slot-runner",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2027-01-01T14:17:50Z"
+      },
+      {
         "name": "render-check",
         "status": "completed",
         "conclusion": "success",
@@ -389,18 +401,6 @@
         "status": "completed",
         "conclusion": "failure",
         "created_at": "2027-01-01T09:57:14Z"
-      },
-      {
-        "name": "render-check",
-        "status": "completed",
-        "conclusion": "failure",
-        "created_at": "2027-01-01T09:54:02Z"
-      },
-      {
-        "name": "render-check",
-        "status": "completed",
-        "conclusion": "failure",
-        "created_at": "2027-01-01T09:51:10Z"
       }
     ],
     "repos": [
@@ -443,11 +443,11 @@
     },
     "ستيك لايف": {
       "ok": true,
-      "note": "0 اليوم · 8 مشترك"
+      "note": "1 اليوم · 8 مشترك"
     },
     "حكاية": {
       "ok": true,
-      "note": "0 اليوم · 12 مشترك"
+      "note": "3 اليوم · 13 مشترك"
     },
     "هندسة الحياة": {
       "ok": true,
