@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:58:52.372Z",
+  "generated_at": "2027-01-02T16:06:50.494Z",
   "channels": [
     {
       "key": "zekaa",
@@ -10,7 +10,7 @@
           "id": "q55D-3wP-7I",
           "title": "5 بروجيكتات فابور فـClaude — رفع الملفات مرة وحدة",
           "published": "2026-12-31T18:00:26+00:00",
-          "views": 351
+          "views": 352
         },
         {
           "id": "nIgVCV3TOq0",
@@ -70,7 +70,7 @@
           "id": "r8NRdTQxmKo",
           "title": "المكالمة اللي ما تسجلتش، ما كانتش",
           "published": "2026-12-27T20:00:04+00:00",
-          "views": 22
+          "views": 24
         },
         {
           "id": "teDvFpOIxGg",
@@ -82,7 +82,7 @@
           "id": "SF-DP9sraZs",
           "title": "مكالمة كتسجل وكتكتب بوحدها",
           "published": "2026-12-26T20:00:09+00:00",
-          "views": 74
+          "views": 75
         },
         {
           "id": "Z6aIR5AMyvA",
@@ -101,7 +101,7 @@
         "id": "q55D-3wP-7I",
         "title": "5 بروجيكتات فابور فـClaude — رفع الملفات مرة وحدة",
         "published": "2026-12-31T18:00:26+00:00",
-        "views": 351
+        "views": 352
       },
       "subs": 5,
       "videos_total": 36,
@@ -230,19 +230,19 @@
           "id": "l6vAgf2_6EI",
           "title": "الفلوس كتشري السعادة؟",
           "published": "2027-01-01T18:00:31+00:00",
-          "views": 71
+          "views": 73
         },
         {
           "id": "NtHFgRafxQo",
           "title": "النوم المنتظم قبل كلشي | حكاية",
           "published": "2027-01-01T17:00:11+00:00",
-          "views": 308
+          "views": 372
         },
         {
           "id": "7rtivcQOJ70",
           "title": "السكرول ماشي راحة | حكاية",
           "published": "2026-12-31T17:00:02+00:00",
-          "views": 106
+          "views": 118
         },
         {
           "id": "cClS8aWPNsw",
@@ -379,31 +379,36 @@
   "github": {
     "runs": [
       {
-        "name": "pipeline-auto",
-        "status": "completed",
-        "conclusion": "failure",
-        "created_at": "2027-01-02T02:06:19Z"
-      },
-      {
-        "name": "slot-runner",
+        "name": "push-mg2",
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2027-01-02T02:06:12Z"
+        "created_at": "2027-01-02T16:05:59Z"
       },
       {
-        "name": "pipeline-auto",
-        "status": "completed",
-        "conclusion": "failure",
-        "created_at": "2027-01-01T21:24:54Z"
-      },
-      {
-        "name": "slot-runner",
+        "name": "push-mg",
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2027-01-01T21:24:47Z"
+        "created_at": "2027-01-02T15:58:33Z"
+      },
+      {
+        "name": "crosspost-delivery",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2027-01-02T14:48:23Z"
+      },
+      {
+        "name": "crosspost-delivery",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2027-01-02T14:46:10Z"
       }
     ],
     "repos": [
+      {
+        "name": "zekaa-crosspost",
+        "private": false,
+        "updated_at": "2027-01-02T14:17:22Z"
+      },
       {
         "name": "jomla",
         "private": false,
@@ -428,11 +433,6 @@
         "name": "channel-pages",
         "private": false,
         "updated_at": "2026-12-26T10:06:26Z"
-      },
-      {
-        "name": "mosaid-demo",
-        "private": false,
-        "updated_at": "2026-12-25T20:16:54Z"
       }
     ]
   },
