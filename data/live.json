@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:54:20.704Z",
+  "generated_at": "2027-01-02T08:58:52.372Z",
   "channels": [
     {
       "key": "zekaa",
@@ -10,13 +10,13 @@
           "id": "q55D-3wP-7I",
           "title": "5 بروجيكتات فابور فـClaude — رفع الملفات مرة وحدة",
           "published": "2026-12-31T18:00:26+00:00",
-          "views": 332
+          "views": 351
         },
         {
           "id": "nIgVCV3TOq0",
           "title": "ChatGPT Voice: النص ما كيكونش حرفي ديما",
           "published": "2026-12-31T10:00:39+00:00",
-          "views": 127
+          "views": 137
         },
         {
           "id": "dwILJC8y_nU",
@@ -64,7 +64,7 @@
           "id": "_F7qaA3Ufg4",
           "title": "Gmail Confidential Mode كيعطل التحويل، ما كيمنعش screenshot",
           "published": "2026-12-28T10:00:30+00:00",
-          "views": 17
+          "views": 18
         },
         {
           "id": "r8NRdTQxmKo",
@@ -101,7 +101,7 @@
         "id": "q55D-3wP-7I",
         "title": "5 بروجيكتات فابور فـClaude — رفع الملفات مرة وحدة",
         "published": "2026-12-31T18:00:26+00:00",
-        "views": 332
+        "views": 351
       },
       "subs": 5,
       "videos_total": 36,
@@ -117,7 +117,7 @@
           "id": "W3GwBG1rGvg",
           "title": "قاعدة 72: فوقاش كتضاعف فلوسك | 72 ÷ النسبة",
           "published": "2027-01-01T19:00:38+00:00",
-          "views": 2
+          "views": 3
         },
         {
           "id": "4ePN8dlkHfQ",
@@ -208,7 +208,7 @@
         "id": "W3GwBG1rGvg",
         "title": "قاعدة 72: فوقاش كتضاعف فلوسك | 72 ÷ النسبة",
         "published": "2027-01-01T19:00:38+00:00",
-        "views": 2
+        "views": 3
       },
       "subs": 8,
       "videos_total": 38,
@@ -224,25 +224,25 @@
           "id": "akUYnhvYTJM",
           "title": "21 يوم ماشي هي القاعدة",
           "published": "2027-01-01T19:00:04+00:00",
-          "views": 3
+          "views": 5
         },
         {
           "id": "l6vAgf2_6EI",
           "title": "الفلوس كتشري السعادة؟",
           "published": "2027-01-01T18:00:31+00:00",
-          "views": 63
+          "views": 71
         },
         {
           "id": "NtHFgRafxQo",
           "title": "النوم المنتظم قبل كلشي | حكاية",
           "published": "2027-01-01T17:00:11+00:00",
-          "views": 269
+          "views": 308
         },
         {
           "id": "7rtivcQOJ70",
           "title": "السكرول ماشي راحة | حكاية",
           "published": "2026-12-31T17:00:02+00:00",
-          "views": 101
+          "views": 106
         },
         {
           "id": "cClS8aWPNsw",
@@ -266,7 +266,7 @@
           "id": "KQhrkP2Za-E",
           "title": "20 دقيقة فالنهار كتبدل كولشي",
           "published": "2026-12-27T17:00:20+00:00",
-          "views": 60
+          "views": 61
         },
         {
           "id": "5DRQo9B1pNU",
@@ -278,7 +278,7 @@
           "id": "wFnin1HSOS8",
           "title": "القراية الثانية كتنسيك | حكاية",
           "published": "2026-12-25T19:00:26+00:00",
-          "views": 112
+          "views": 113
         },
         {
           "id": "Y0ILSQZDvMc",
@@ -315,7 +315,7 @@
         "id": "akUYnhvYTJM",
         "title": "21 يوم ماشي هي القاعدة",
         "published": "2027-01-01T19:00:04+00:00",
-        "views": 3
+        "views": 5
       },
       "subs": 13,
       "videos_total": 19,
@@ -382,6 +382,18 @@
         "name": "pipeline-auto",
         "status": "completed",
         "conclusion": "failure",
+        "created_at": "2027-01-02T02:06:19Z"
+      },
+      {
+        "name": "slot-runner",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2027-01-02T02:06:12Z"
+      },
+      {
+        "name": "pipeline-auto",
+        "status": "completed",
+        "conclusion": "failure",
         "created_at": "2027-01-01T21:24:54Z"
       },
       {
@@ -389,21 +401,14 @@
         "status": "completed",
         "conclusion": "success",
         "created_at": "2027-01-01T21:24:47Z"
-      },
-      {
-        "name": "pipeline-auto",
-        "status": "completed",
-        "conclusion": "failure",
-        "created_at": "2027-01-01T14:17:58Z"
-      },
-      {
-        "name": "slot-runner",
-        "status": "completed",
-        "conclusion": "success",
-        "created_at": "2027-01-01T14:17:50Z"
       }
     ],
     "repos": [
+      {
+        "name": "jomla",
+        "private": false,
+        "updated_at": "2027-01-02T02:31:49Z"
+      },
       {
         "name": "daftar-privacy",
         "private": false,
@@ -428,11 +433,6 @@
         "name": "mosaid-demo",
         "private": false,
         "updated_at": "2026-12-25T20:16:54Z"
-      },
-      {
-        "name": "mosaid-bot",
-        "private": false,
-        "updated_at": "2026-12-25T16:43:53Z"
       }
     ]
   },
